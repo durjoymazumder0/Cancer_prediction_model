@@ -4,7 +4,8 @@ Overview
 This project implements a Random Forest classifier to predict cancer diagnosis based on various patient features including age, BMI, genetic risk, lifestyle factors, and medical history. The model achieves 92% accuracy on the test dataset.
 Dataset
 Source: Kaggle - Cancer Prediction Dataset
-Features:
+Features
+
 Age: Patient age
 Gender: Patient gender (0/1)
 BMI: Body Mass Index
@@ -23,12 +24,20 @@ Precision:
 
 No Cancer (0): 91%
 Cancer (1): 92%
+
+
 Recall:
+
 No Cancer (0): 96%
 Cancer (1): 85%
+
+
 F1-Score:
+
 No Cancer (0): 93%
 Cancer (1): 89%
+
+
 
 Requirements
 pandas
